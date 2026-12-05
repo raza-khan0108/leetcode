@@ -45,6 +45,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raza-khan0108/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raza-khan0108/leetcode/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/raza-khan0108/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/raza-khan0108/leetcode/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/raza-khan0108/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raza-khan0108/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -116,6 +117,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/raza-khan0108/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/raza-khan0108/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/raza-khan0108/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -137,6 +139,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/raza-khan0108/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/raza-khan0108/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/raza-khan0108/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -147,6 +150,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 | ------- |
 | [0002-add-two-numbers](https://github.com/raza-khan0108/leetcode/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/raza-khan0108/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/raza-khan0108/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raza-khan0108/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/raza-khan0108/leetcode/tree/master/1201-ugly-number-iii) |
@@ -259,6 +263,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raza-khan0108/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/raza-khan0108/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raza-khan0108/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -277,6 +282,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/raza-khan0108/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raza-khan0108/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/raza-khan0108/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
