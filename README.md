@@ -45,6 +45,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raza-khan0108/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raza-khan0108/leetcode/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/raza-khan0108/leetcode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/raza-khan0108/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/raza-khan0108/leetcode/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/raza-khan0108/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -118,6 +119,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/raza-khan0108/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/raza-khan0108/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/raza-khan0108/leetcode/tree/master/1357-apply-discount-every-n-orders) |
@@ -264,6 +266,7 @@ Browse by topic in the index below, or open a problem folder directly using its 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/raza-khan0108/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raza-khan0108/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/raza-khan0108/leetcode/tree/master/1202-smallest-string-with-swaps) |
