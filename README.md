@@ -48,6 +48,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [0011-container-with-most-water](https://github.com/raza-khan0108/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raza-khan0108/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raza-khan0108/leetcode/tree/master/0027-remove-element) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/raza-khan0108/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/raza-khan0108/leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/raza-khan0108/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/raza-khan0108/leetcode/tree/master/0268-missing-number) |
@@ -220,6 +221,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/raza-khan0108/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1563-stone-game-v](https://github.com/raza-khan0108/leetcode/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raza-khan0108/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/raza-khan0108/leetcode/tree/master/1872-stone-game-viii) |
