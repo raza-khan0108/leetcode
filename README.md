@@ -65,6 +65,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raza-khan0108/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/raza-khan0108/leetcode/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/raza-khan0108/leetcode/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/raza-khan0108/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/raza-khan0108/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/raza-khan0108/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/raza-khan0108/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -236,6 +237,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raza-khan0108/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/raza-khan0108/leetcode/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raza-khan0108/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/raza-khan0108/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/raza-khan0108/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3665-twisted-mirror-path-count](https://github.com/raza-khan0108/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/raza-khan0108/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -374,6 +376,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/raza-khan0108/leetcode/tree/master/1254-number-of-closed-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/raza-khan0108/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/raza-khan0108/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/raza-khan0108/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/raza-khan0108/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
