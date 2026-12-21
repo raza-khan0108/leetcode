@@ -105,6 +105,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [1202-smallest-string-with-swaps](https://github.com/raza-khan0108/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/raza-khan0108/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/raza-khan0108/leetcode/tree/master/1927-sum-game) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raza-khan0108/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raza-khan0108/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/raza-khan0108/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raza-khan0108/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -238,6 +239,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [1563-stone-game-v](https://github.com/raza-khan0108/leetcode/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raza-khan0108/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/raza-khan0108/leetcode/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raza-khan0108/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raza-khan0108/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raza-khan0108/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/raza-khan0108/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
