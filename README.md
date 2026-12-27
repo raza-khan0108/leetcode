@@ -120,6 +120,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/raza-khan0108/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/raza-khan0108/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/raza-khan0108/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/raza-khan0108/leetcode/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raza-khan0108/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/raza-khan0108/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Segment Tree
@@ -191,6 +192,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/raza-khan0108/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/raza-khan0108/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/raza-khan0108/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/raza-khan0108/leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -258,6 +260,7 @@ Browse the generated index by topic, or find a problem folder by its number and 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/raza-khan0108/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/raza-khan0108/leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/raza-khan0108/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/raza-khan0108/leetcode/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/raza-khan0108/leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Prefix Sum
 |  |
